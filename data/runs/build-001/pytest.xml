@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="pytest" tests="24" failures="0" errors="0" skipped="0">
+    <testcase classname="tests.test_api" name="test_clean_invoice_goes_to_approval" time="0.103"></testcase>
+    <testcase classname="tests.test_api" name="test_price_variance_puts_invoice_on_hold" time="0.222"></testcase>
+    <testcase classname="tests.test_api" name="test_exact_duplicate_is_rejected" time="0.154"></testcase>
+    <testcase classname="tests.test_api" name="test_over_billing_across_two_invoices" time="0.246"></testcase>
+    <testcase classname="tests.test_api" name="test_amount_anomaly_for_unusually_large_invoice" time="0.254"></testcase>
+    <testcase classname="tests.test_api" name="test_wrong_printed_tax_is_held" time="0.036"></testcase>
+    <testcase classname="tests.test_api" name="test_unknown_vendor_returns_422" time="0.015"></testcase>
+    <testcase classname="tests.test_api" name="test_invalid_payload_returns_422[lines]" time="0.337"></testcase>
+    <testcase classname="tests.test_api" name="test_invalid_payload_returns_422[invoice_date]" time="0.111"></testcase>
+    <testcase classname="tests.test_api" name="test_approval_routing[AP_CLERK]" time="0.101"></testcase>
+    <testcase classname="tests.test_api" name="test_approval_routing[AP_MANAGER]" time="0.398"></testcase>
+    <testcase classname="tests.test_api" name="test_approval_routing[FINANCE_DIRECTOR]" time="0.193"></testcase>
+    <testcase classname="tests.test_api" name="test_approval_routing[CFO]" time="0.336"></testcase>
+    <testcase classname="tests.test_api" name="test_approver_without_authority_gets_403" time="0.196"></testcase>
+    <testcase classname="tests.test_api" name="test_end_to_end_hold_release_approve_pay" time="0.259"></testcase>
+    <testcase classname="tests.test_api" name="test_upload_valid_pdf" time="0.069"></testcase>
+    <testcase classname="tests.test_api" name="test_upload_pdf_with_exception[price]" time="0.258"></testcase>
+    <testcase classname="tests.test_api" name="test_upload_pdf_with_exception[qty]" time="0.349"></testcase>
+    <testcase classname="tests.test_api" name="test_upload_non_pdf_is_refused" time="0.214"></testcase>
+    <testcase classname="tests.test_api" name="test_ui_pages_render" time="0.299"></testcase>
+    <testcase classname="tests.test_api" name="test_payment_run_totals" time="0.272"></testcase>
+    <testcase classname="tests.test_api" name="test_vendor_mismatch_is_held" time="0.035"></testcase>
+    <testcase classname="tests.test_api" name="test_item_not_on_po_is_held" time="0.306"></testcase>
+    <testcase classname="tests.test_api" name="test_future_dated_invoice_is_held" time="0.241"></testcase>
+  </testsuite>
+</testsuites>

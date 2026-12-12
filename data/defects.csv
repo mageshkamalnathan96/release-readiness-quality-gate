@@ -1,0 +1,6 @@
+key,summary,severity,status,component
+APM-412,"Approval routed to AP_MANAGER instead of FINANCE_DIRECTOR at $32,770",High,Open,Approvals
+APM-405,Aging report bucket off by one day,Medium,Open,Reporting
+APM-398,Export to Excel drops currency column,Low,Open,Reporting
+APM-377,Printed tax not compared when subtotal missing,High,Closed,Three-Way Match
+APM-360,Payment run test depends on run order (test defect),Medium,Open,Test Automation

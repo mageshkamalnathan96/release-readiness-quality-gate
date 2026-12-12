@@ -1,0 +1,222 @@
+[
+ {
+  "name": "Three-way match",
+  "elements": [
+   {
+    "type": "scenario",
+    "name": "Invoice matching PO price and received quantity goes to approval",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1245168811
+      }
+     }
+    ]
+   },
+   {
+    "type": "scenario",
+    "name": "Billing more than was received is held",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1892417629
+      }
+     }
+    ]
+   },
+   {
+    "type": "scenario",
+    "name": "Item that is not on the purchase order is held",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 2391341137
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Duplicate invoice prevention",
+  "elements": [
+   {
+    "type": "scenario",
+    "name": "Same invoice number in a different format is rejected",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1264741109
+      }
+     }
+    ]
+   },
+   {
+    "type": "scenario",
+    "name": "Same amount within 7 days is held as a possible duplicate",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 2443250546
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Approval routing and payment run",
+  "elements": [
+   {
+    "type": "scenario",
+    "name": "Invoice is routed by total amount including tax",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1944194228
+      }
+     }
+    ]
+   },
+   {
+    "type": "scenario",
+    "name": "Approver below the required level is refused",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1408462072
+      }
+     }
+    ]
+   },
+   {
+    "type": "scenario",
+    "name": "Payment run pays approved invoices only",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1242776403
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Upload and approve invoices in the web app",
+  "elements": [
+   {
+    "type": "scenario",
+    "name": "Clean PDF invoice is read and sent for approval",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 1589224485
+      }
+     }
+    ]
+   },
+   {
+    "type": "scenario",
+    "name": "Clerk approves a clean invoice from the invoice page",
+    "steps": [
+     {
+      "name": "the AP test data is reset",
+      "result": {
+       "status": "passed",
+       "duration": 120000000
+      }
+     },
+     {
+      "name": "the scenario runs",
+      "result": {
+       "status": "passed",
+       "duration": 2168065849
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

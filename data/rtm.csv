@@ -1,0 +1,11 @@
+requirement_id,requirement,priority,test_ids
+AP-01,Price within ±2% of PO passes; outside is held,P1,tests.test_api::test_price_variance_puts_invoice_on_hold;Three-way match::Invoice matching PO price and received quantity goes to approval
+AP-02,Billed quantity cannot exceed received quantity,P1,tests.test_api::test_over_billing_across_two_invoices;Three-way match::Billing more than was received is held
+AP-05,Exact duplicate invoices are rejected,P1,tests.test_api::test_exact_duplicate_is_rejected;Duplicate invoice prevention::Same invoice number in a different format is rejected
+AP-07,Tax must equal 13% HST,P2,tests.test_api::test_wrong_printed_tax_is_held
+AP-08,Unusual amounts are held,P2,tests.test_api::test_amount_anomaly_for_unusually_large_invoice
+AP-09,Approval routed by total (4 levels),P1,tests.test_api::test_approval_routing[AP_CLERK];tests.test_api::test_approval_routing[AP_MANAGER];tests.test_api::test_approval_routing[FINANCE_DIRECTOR];tests.test_api::test_approval_routing[CFO];Approval routing and payment run::Invoice is routed by total amount including tax
+AP-10,Approvers cannot exceed their authority,P1,tests.test_api::test_approver_without_authority_gets_403;Approval routing and payment run::Approver below the required level is refused
+AP-12,Payment run pays approved invoices only,P1,tests.test_api::test_end_to_end_hold_release_approve_pay;Approval routing and payment run::Payment run pays approved invoices only
+AP-13,Invoices can be uploaded as PDF,P2,tests.test_api::test_upload_valid_pdf;Upload and approve invoices in the web app::Clean PDF invoice is read and sent for approval
+AP-14,Invalid input is refused,P2,tests.test_api::test_unknown_vendor_returns_422;tests.test_api::test_upload_non_pdf_is_refused

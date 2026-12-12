@@ -1,0 +1,60 @@
+{
+  "release": "AP Invoice Processing R1.4",
+  "decision": "NO-GO",
+  "score": 86.8,
+  "gates": [
+    {
+      "name": "Pass rate, latest build (excl. quarantined flaky)",
+      "actual": 95.5,
+      "target": ">= 95%",
+      "passed": true
+    },
+    {
+      "name": "Open Critical defects",
+      "actual": 0.0,
+      "target": "<= 0",
+      "passed": true
+    },
+    {
+      "name": "Open High defects",
+      "actual": 1.0,
+      "target": "<= 2",
+      "passed": true
+    },
+    {
+      "name": "P1 requirement coverage (passing tests)",
+      "actual": 83.3,
+      "target": ">= 100%",
+      "passed": false
+    },
+    {
+      "name": "New regressions in latest build",
+      "actual": 2.0,
+      "target": "<= 0",
+      "passed": false
+    }
+  ],
+  "conditions": [
+    "2 flaky test(s) quarantined; fix or re-run before sign-off: Clerk approves a clean invoice from the invoice page, Payment run pays approved invoices",
+    "P1 requirements without a passing test: AP-09"
+  ],
+  "components": {
+    "pass_rate": 0.955,
+    "defects": 0.9,
+    "coverage": 0.9,
+    "stability": 0.785,
+    "trend": 0.5,
+    "pass_rate_pct": 95.5,
+    "flaky_rate_pct": 4.3,
+    "open_critical": 0,
+    "open_high": 1,
+    "p1_coverage_pct": 83.3,
+    "all_coverage_pct": 90.0,
+    "trend_pts": -5.0,
+    "latest_build": 10,
+    "regressions": [
+      "Approval routing and payment run::Invoice is routed by total amount including tax",
+      "tests.test_api::test_approval_routing[FINANCE_DIRECTOR]"
+    ]
+  }
+}

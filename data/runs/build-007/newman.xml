@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="AP Invoice API" tests="12" failures="1" errors="0" skipped="0">
+    <testcase classname="AP Invoice API" name="Health check" time="0.030"></testcase>
+    <testcase classname="AP Invoice API" name="List vendors" time="0.122"></testcase>
+    <testcase classname="AP Invoice API" name="Clean invoice goes to approval" time="0.011"></testcase>
+    <testcase classname="AP Invoice API" name="Price 4% above PO goes on hold" time="0.037"></testcase>
+    <testcase classname="AP Invoice API" name="Quantity above receipt goes on hold" time="0.157"></testcase>
+    <testcase classname="AP Invoice API" name="Same invoice number is rejected" time="0.018"></testcase>
+    <testcase classname="AP Invoice API" name="Held invoice cannot be approved" time="0.027"></testcase>
+    <testcase classname="AP Invoice API" name="Release hold with reason" time="0.029"></testcase>
+    <testcase classname="AP Invoice API" name="AP_MANAGER cannot approve FINANCE_DIRECTOR invoice" time="0.177"></testcase>
+    <testcase classname="AP Invoice API" name="Payment run pays approved invoices" time="0.044"><failure message="AssertionError: Two invoices paid: expected 3 to deeply equal 2">AssertionError: Two invoices paid: expected 3 to deeply equal 2</failure></testcase>
+    <testcase classname="AP Invoice API" name="Unknown vendor returns 422" time="0.014"></testcase>
+    <testcase classname="AP Invoice API" name="Invalid date returns 422" time="0.170"></testcase>
+  </testsuite>
+</testsuites>

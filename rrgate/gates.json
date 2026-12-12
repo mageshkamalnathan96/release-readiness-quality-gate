@@ -1,0 +1,22 @@
+{
+  "history_window": 10,
+  "trend_builds": 3,
+  "gates": {
+    "min_pass_rate_pct": 95,
+    "max_open_critical": 0,
+    "max_open_high": 2,
+    "min_p1_coverage_pct": 100,
+    "max_new_regressions": 0
+  },
+  "weights": {
+    "pass_rate": 35,
+    "defects": 25,
+    "coverage": 20,
+    "stability": 10,
+    "trend": 10
+  },
+  "score": {
+    "go_at_or_above": 90,
+    "no_go_below": 75
+  }
+}
