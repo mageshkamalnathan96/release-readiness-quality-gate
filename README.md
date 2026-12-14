@@ -1,6 +1,6 @@
 # Release Readiness Quality Gate
 
-![CI](https://github.com/YOUR-GITHUB-USERNAME/release-readiness-quality-gate/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mageshkamalnathan96/release-readiness-quality-gate/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![pytest](https://img.shields.io/badge/tests-27%20passing-brightgreen)
 ![Jenkins](https://img.shields.io/badge/CI-Jenkins%20gate-D24939)
 
